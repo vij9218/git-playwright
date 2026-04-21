@@ -1,0 +1,11 @@
+This is another exaple file
+What You Should Learn First (Beginner Path)
+Since you’re learning Playwright, start with:
+
+git init
+git status
+git add .
+git commit
+git push
+GitHub repo creation
+Pull request basics
