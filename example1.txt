@@ -1,11 +1,23 @@
+Working Directory - > Staging area -> Local Repository - > Remote repository
+
+to send all the files to Remote Repository that should be saved in local by using "Push" command
+
+
+
 This is another exaple file
 What You Should Learn First (Beginner Path)
 Since you’re learning Playwright, start with:
 
-git init
-git status
+git init - starts tracking this project/folder from git. This command initializes a new Git repository in your current folder 
+
+what happens when enter this command? - creates a hidden .git directory and Git starts tracking changes in this folder
+
+git status - Show the current status of the project - it tells which files are untracked, which are modified which are stages(ready to commit)
 git add .
 git commit
 git push
 GitHub repo creation
 Pull request basics
+
+
+
