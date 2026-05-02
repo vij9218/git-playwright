@@ -9,7 +9,7 @@ const config = {
   timeout: 30000, // Set the maximum time for each test to 30 seconds. If a test takes longer than this time, it will be considered as failed and will be terminated. This can help prevent tests from hanging indefinitely and ensure that your test suite runs efficiently.
   use: {
     timeout: 10000,
-    headless: false,
+    headless: true,
     viewport: { width: 1280, height: 720 },
     ignoreHTTPSErrors: true,
     video: 'on',
