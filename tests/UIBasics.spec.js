@@ -38,9 +38,10 @@ test('page urltest', async ({page, browserName}) =>
         //assertion to check if the url contains "dashboard"
 
         //assertion to check if the title contains "Rahul Shetty Academy"
-    }
+            }
 
 );
+//adding this to git
 
         
 
